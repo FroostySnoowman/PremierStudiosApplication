@@ -1,0 +1,12 @@
+name = "premier-blog-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+FRONTEND_URL = "http://localhost:5173"
+CORS_ORIGIN = "https://premierblog.pages.dev,http://localhost:5173"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "premier-blog-db"
+database_id = "28970233-02cd-4309-b86e-c1c3b9d429f5"
